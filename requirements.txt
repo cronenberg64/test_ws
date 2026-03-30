@@ -1,0 +1,26 @@
+# ====================================
+# Person Perception — Grounded-SAM Edition (NimbRo Methodology)
+# Requirements for standalone (non-ROS) testing
+# ====================================
+
+# Core
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+transformers>=4.33.0
+timm>=0.6.0
+pyyaml
+
+# Deep Learning (CUDA)
+# IMPORTANT: To use your RTX 3050 Ti, run this command manually in your venv:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Face Recognition
+insightface>=0.7.3
+onnxruntime-gpu==1.19.2
+
+# Metrics
+scipy>=1.10.0
